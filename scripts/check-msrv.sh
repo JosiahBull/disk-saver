@@ -52,7 +52,7 @@ fi
 
 echo "declared MSRV: $msrv"
 
-rustup toolchain list 2>/dev/null | grep -q "^$msrv" ||
+grep -q "^$msrv" <<< "$(rustup toolchain list 2>/dev/null)" ||
     fail "toolchain $msrv is not installed (rustup toolchain install $msrv --profile minimal)"
 
 # A separate target directory, deliberately. Artifacts are keyed by rustc version, so sharing
