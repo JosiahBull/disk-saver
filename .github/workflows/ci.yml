@@ -81,7 +81,7 @@ jobs:
       # macOS trash directory, the launchd unit, the `codesign` probing in `doctor` — and a
       # single-OS lint run compiles exactly one side of each.
       matrix:
-        os: [ubuntu-latest, macos-latest]
+        os: [ubuntu-latest, macos-15]
     steps:
       - uses: actions/checkout@v7.0.1
 
@@ -105,7 +105,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        os: [ubuntu-latest, macos-latest]
+        os: [ubuntu-latest, macos-15]
     steps:
       - uses: actions/checkout@v7.0.1
 
@@ -320,7 +320,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        os: [ubuntu-latest, macos-latest]
+        os: [ubuntu-latest, macos-15]
     steps:
       - uses: actions/checkout@v7.0.1
 
